@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import { Menu } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -26,7 +25,7 @@ export default function Home() {
             />
           </div>
           <Button variant="ghost" size="icon" className="w-9 h-auto p-0">
-            <Menu className="w-6 h-6" />
+            <Image src="/hamburger.svg" alt="Menu" width={24} height={24} className="w-6 h-6" />
           </Button>
         </header>
         <Image
