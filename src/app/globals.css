@@ -65,6 +65,9 @@
   body {
     @apply bg-background text-foreground;
   }
+  html, body {
+    overflow: hidden !important;
+  }
   body::-webkit-scrollbar {
     display: none !important;
   }
