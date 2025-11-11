@@ -25,7 +25,7 @@ export default function Home() {
             />
           </div>
           <Button variant="ghost" size="icon" className="w-9 h-auto p-0">
-            <Image src="/hamburger.svg" alt="Menu" width={32} height={32} className="w-8 h-8" />
+            <Image src="/hamburger.svg" alt="Menu" width={60} height={60} className="w-8 h-8 scale-[2]" />
           </Button>
         </header>
         <Image
