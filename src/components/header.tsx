@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Briefcase, Home, Mail, Menu, User } from "lucide-react";
+import { Home, Menu } from "lucide-react";
 import { Logo } from "./icons";
 import { ThemeToggle } from "./theme-toggle";
 import { cn } from "@/lib/utils";
@@ -12,9 +12,6 @@ import { useState } from "react";
 
 const navItems = [
   { href: "/", label: "Home", icon: Home },
-  { href: "/projects", label: "Projects", icon: Briefcase },
-  { href: "/about", label: "About", icon: User },
-  { href: "/contact", label: "Contact", icon: Mail },
 ];
 
 const NavLink = ({

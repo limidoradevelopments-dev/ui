@@ -1,53 +1,119 @@
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowDown, ArrowRight } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import Image from 'next/image';
-import Link from 'next/link';
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
-
   return (
-    <div className="flex flex-col">
-      <section className="relative flex h-[calc(100dvh-5rem)] w-full flex-col items-center justify-center overflow-hidden">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            data-ai-hint={heroImage.imageHint}
-            priority
-          />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-        <div className="absolute inset-0 bg-black/30" />
-
-        <div className="relative z-10 flex animate-fade-in-up flex-col items-center justify-center p-4 text-center">
-          <h1 className="font-headline text-5xl font-extrabold tracking-tight text-primary-foreground sm:text-6xl md:text-7xl lg:text-8xl">
-            MotionFolio
-          </h1>
-          <p className="mt-4 max-w-2xl text-lg text-primary-foreground/80 md:text-xl">
-            A sleek, animated personal portfolio to showcase professional work with creativity and flair.
-          </p>
-          <Button asChild size="lg" className="mt-8">
-            <Link href="/projects">
-              View My Work <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
+    <div className="flex flex-col items-start relative bg-white">
+      <section className="relative self-stretch w-full h-[900px] bg-[#b6b6b6]">
+        <header className="flex w-full max-w-[1440px] items-center justify-between px-5 py-0 absolute top-0 left-1/2 -translate-x-1/2 border-b [border-bottom-style:solid] border-[#0000001c]">
+          <Button asChild className="h-auto bg-[#29261f] hover:bg-[#29261f]/90 px-[16.29px] py-[5px]">
+            <a href="#" className="[font-family:'Cagliostro',Helvetica] font-normal text-white text-[14.3px] tracking-[-0.72px] leading-[normal]">
+              CONTACT
+            </a>
           </Button>
+          <div className="inline-flex items-center justify-center gap-3.5 self-stretch">
+            <p className="w-[167px] [font-family:'Cagliostro',Helvetica] font-normal text-[#0000007d] text-[14.3px] text-right tracking-[-0.72px] leading-[13px]">
+              The way to make every pizel perfect with your ideas
+            </p>
+            <div className="w-px h-[63.69px] bg-current opacity-10"></div>
+            <Image
+              width={77}
+              height={76}
+              className="w-[77.01px] h-[76.2px]"
+              alt="Logo"
+              src="/img-e0349-1.png"
+            />
+          </div>
+          <Button variant="ghost" size="icon" className="w-9 h-auto p-0">
+            <Menu className="w-6 h-6" />
+          </Button>
+        </header>
+        <Image
+          width={688}
+          height={746}
+          className="absolute top-[120px] left-[23px] w-[688px] h-[746px]"
+          alt="Designer portrait"
+          src="/group-1.png"
+        />
+        <div className="flex flex-col w-[625px] items-start gap-7 absolute top-[646px] left-[730px]">
+          <h2 className="self-stretch [font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#3f3b35] text-[38px] tracking-[-1.90px] leading-[47px]">
+            Doing right by those who trust us isn't a strategy — it's the only
+            way we know how to work.
+          </h2>
+          <div className="inline-flex items-center gap-[17px]">
+            <Button asChild className="w-[158px] h-[50px] bg-[#29261f] hover:bg-[#29261f]/90 px-[28.05px] py-[8.61px]">
+              <a href="#" className="[font-family:'Cagliostro',Helvetica] font-normal text-white text-[15px] tracking-[-0.75px] leading-[normal]">
+                VIEW WORKS
+              </a>
+            </Button>
+            <Button asChild variant="outline" className="w-[158px] h-[50px] border-[#29261f] bg-transparent hover:bg-[#29261f]/10 px-[28.05px] py-[8.61px]">
+              <a href="#" className="[font-family:'Cagliostro',Helvetica] font-normal text-[#29261f] text-[15px] tracking-[-0.75px] leading-[normal]">
+                CONTACT
+              </a>
+            </Button>
+          </div>
         </div>
-        <div className="absolute bottom-8 z-10 animate-bounce">
-          <ArrowDown className="h-6 w-6 text-primary-foreground/50" />
-        </div>
+        <nav className="flex flex-col w-[65px] h-[900px] items-center justify-center px-0 py-[97px] absolute top-0 left-[1375px]">
+          <Button asChild variant="link" className="px-[59px] py-[26px] h-auto self-stretch w-full ml-[-63.00px] mr-[-63.00px] rotate-90 hover:bg-transparent">
+            <a href="#" className="mt-[-1.00px] rotate-180 [font-family:'Arial-Regular',Helvetica] font-normal text-[#00000080] text-lg tracking-[-0.90px] leading-[13px] whitespace-nowrap">
+              Whatsapp
+            </a>
+          </Button>
+          <Button asChild variant="link" className="px-[59px] py-[26px] h-auto self-stretch w-full ml-[-63.00px] mr-[-63.00px] rotate-90 hover:bg-transparent">
+            <a href="#" className="mt-[-1.00px] rotate-180 [font-family:'Arial-Regular',Helvetica] font-normal text-[#00000080] text-lg tracking-[-0.90px] leading-[13px] whitespace-nowrap">
+              Behance
+            </a>
+          </Button>
+          <Button asChild variant="link" className="px-[59px] py-[26px] h-auto self-stretch w-full ml-[-63.00px] mr-[-63.00px] rotate-90 hover:bg-transparent">
+            <a href="#" className="mt-[-1.00px] rotate-180 [font-family:'Arial-Regular',Helvetica] font-normal text-[#00000080] text-lg tracking-[-0.90px] leading-[13px] whitespace-nowrap">
+              Instagram
+            </a>
+          </Button>
+        </nav>
+        <h1 className="absolute top-[147px] left-[730px] w-[538px] [font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#f7f7f7] text-[90px] tracking-[-4.50px] leading-[103px]">
+          UI/UX DESIGNER
+        </h1>
       </section>
-
-      <section id="content" className="container py-16 text-center md:py-24">
-        <h2 className="mb-4 font-headline text-3xl font-bold md:text-4xl">
-          Crafting Digital Experiences
-        </h2>
-        <p className="mx-auto max-w-3xl text-muted-foreground md:text-lg">
-          Explore a collection of projects where design meets technology. Each piece reflects a commitment to quality, user experience, and modern web standards.
-        </p>
+      <section className="flex flex-col h-[136px] items-center justify-center gap-2.5 px-[125px] py-[25px] self-stretch w-full bg-[#f7f7f7] overflow-hidden">
+        <div className="inline-flex items-center justify-center gap-[53px] animate-marquee">
+          <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              UI/UX DESIGN
+            </span>
+          </div>
+          <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              WEB DESIGN
+            </span>
+          </div>
+          <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              GRAPHIC DESIGN
+            </span>
+          </div>
+          <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              UI/UX DESIGN
+            </span>
+          </div>
+           <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              WEB DESIGN
+            </span>
+          </div>
+          <div className="inline-flex items-center gap-2.5 flex-shrink-0">
+            <Image width={31} height={29} alt="Decorative icon" src="/-.svg" />
+            <span className="[font-family:'Cactus_Classical_Serif',Helvetica] font-normal text-[#b6b6b6] text-[25px] text-center tracking-[-1.25px] leading-[62px] whitespace-nowrap">
+              GRAPHIC DESIGN
+            </span>
+          </div>
+        </div>
       </section>
     </div>
   );
