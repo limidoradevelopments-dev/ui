@@ -97,7 +97,7 @@ export type Skill = {
 export const skills: Skill[] = [
   { name: 'TypeScript', level: 95, description: 'For robust, scalable, and maintainable codebases.' },
   { name: 'React & Next.js', level: 90, description: 'Building performant and modern web applications.' },
-  { name:g: 'User Interface & Experience', level: 85, description: 'Crafting intuitive and beautiful user interfaces.' },
+  { name: 'User Interface & Experience', level: 85, description: 'Crafting intuitive and beautiful user interfaces.' },
   { name: 'Tailwind CSS', level: 95, description: 'For rapid and utility-first UI development.' },
   { name: 'Node.js', level: 80, description: 'Developing server-side logic and APIs.' },
   { name: 'Databases (SQL & NoSQL)', level: 75, description: 'Designing and managing data persistence.' },
