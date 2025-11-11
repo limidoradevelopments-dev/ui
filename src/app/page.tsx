@@ -4,7 +4,7 @@ import Image from 'next/image';
 export default function Home() {
   return (
     <div className="flex flex-col items-start relative bg-white">
-      <section className="relative self-stretch w-full h-[900px] bg-[#b6b6b6]">
+      <section className="relative self-stretch w-full h-screen bg-[#b6b6b6]">
         <header className="flex w-full max-w-[1440px] items-center justify-between px-5 py-0 absolute top-0 left-1/2 -translate-x-1/2 border-b [border-bottom-style:solid] border-[#0000001c]">
           <Button asChild className="h-auto bg-[#29261f] hover:bg-[#29261f]/90 px-[16.29px] py-[5px]">
             <a href="#" className="[font-family:'Cagliostro',Helvetica] font-normal text-white text-[14.3px] tracking-[-0.72px] leading-[normal]">
