@@ -3,6 +3,7 @@ import './globals.css';
 import { cn } from '@/lib/utils';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Toaster } from '@/components/ui/toaster';
+import SmoothScroll from '@/components/smooth-scroll';
 
 export const metadata: Metadata = {
   title: 'MotionFolio - Personal Portfolio',
@@ -34,10 +35,12 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <div className="relative flex min-h-dvh flex-col bg-background">
-            <main>{children}</main>
-          </div>
-          <Toaster />
+          <SmoothScroll>
+            <div className="relative flex min-h-dvh flex-col bg-background">
+              <main>{children}</main>
+            </div>
+            <Toaster />
+          </SmoothScroll>
         </ThemeProvider>
       </body>
     </html>
